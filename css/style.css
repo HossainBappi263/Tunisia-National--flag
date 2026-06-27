@@ -1,0 +1,54 @@
+*{
+    margin: 0; padding: 0;
+}
+.body{
+    width: 400px;
+    height: 250px;
+    background-color: rgb(228, 8, 8);
+    margin: 0 auto;
+    position: relative;
+}
+.whitepart{
+   width: 130px;
+    height: 130px;
+    background-color: white;
+    top: 38%;
+    left: 48%;
+    transform: translate(-46%, -50%);
+    position: absolute;
+    border-radius: 202px;
+}
+.redpart{
+       width: 100px;
+    height: 100px;
+    background-color: rgb(228, 8, 8);
+    top: 50%;
+    left: 47%;
+    transform: translate(-46%, -50%);
+    position: absolute;
+    border-radius: 202px;
+}
+.starone{
+ width: 80px;
+    height: 80px;
+    background-color: white;
+    top: 50%;
+    left: 65%;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    border-radius: 184px;
+
+}
+.star{
+    width: 50px;
+    height: 50px;
+    background-color: rgb(228, 8, 8);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    position: absolute;
+    border-radius: 184px;
+    clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+
+
+}
